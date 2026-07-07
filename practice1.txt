@@ -1,0 +1,5 @@
+Hi everyone
+We are learning file I/O
+using java
+I Like java
+1,2,4,7,45,67,38
